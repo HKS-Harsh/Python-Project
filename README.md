@@ -46,8 +46,10 @@ The Student Grade Calculator is a Python-based application that calculates a stu
 ```text
 Student Grade Calculator/
 │
-├── Student_Grade_Calculator.py
-└── README.md
+├── Student_Grade_Calculator Code
+├── Project Report
+├── Presentation
+└── Documentation
 ```
 
 ## Author
